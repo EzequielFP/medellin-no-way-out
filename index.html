@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Medellín: No Way Out · Juego de zombis en la Medellín real, para Android</title>
+<meta name="description" content="Un virus bajó con la niebla y queda un solo Metro por salir. Escapa por siete barrios de Medellín hechos con el mapa real de la ciudad. Para Android, sin internet y sin anuncios.">
+<meta name="theme-color" content="#0c1315">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Medellín: No Way Out">
+<meta property="og:description" content="Escapa por siete barrios de Medellín hechos con el mapa real de la ciudad. Juego para Android.">
+<meta property="og:image" content="https://medellin-no-way-out.pages.dev/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://medellin-no-way-out.pages.dev/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://medellin-no-way-out.pages.dev/">
+<link rel="icon" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="preload" as="image" href="img/candelaria.webp">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="salto" href="#barrios">Ir al contenido</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio"><span class="placa">Medellín:</span> No Way Out</a>
+  <nav aria-label="Secciones"><a href="#barrios">Barrios</a><a href="#mapa">El mapa real</a><a href="#infectados">Infectados</a><a href="#retos">Retos</a><a href="#preguntas">Preguntas</a></nav>
+</header>
+
+<main>
+<section class="inicio" id="inicio">
+  <video class="fondo" data-vivo muted loop playsinline preload="none" poster="img/candelaria.webp" src="video/candelaria.mp4" aria-hidden="true" tabindex="-1"></video>
+  <div class="ancho">
+    <h1><span class="placa">Medellín:</span><span class="nwo">No Way Out</span></h1>
+    <p class="lema">El virus bajó con la niebla. Queda un solo Metro por salir.</p>
+    <div class="bajar" data-bajar></div>
+    <p class="menudo">Para Android. Se juega sin internet, sin anuncios y sin crear una cuenta.</p>
+  </div>
+</section>
+
+<section class="salidas" id="barrios" aria-labelledby="t-barrios">
+  <div class="ancho">
+    <h2 id="t-barrios">Siete barrios. Escoge por dónde salir.</h2>
+    <div class="tablero">
+      <div class="lista" id="lista" role="tablist" aria-label="Barrios" aria-orientation="vertical"></div>
+      <div class="pantalla" id="pantalla" role="tabpanel" aria-live="polite">
+        <video id="cine" data-vivo muted loop playsinline preload="none" poster="img/comuna13.webp" aria-hidden="true" tabindex="-1"></video>
+        <div class="solapas" id="solapas" aria-hidden="true"></div>
+        <div class="ficha"><p id="cuenta"></p><dl><div><dt>Cómo se sale</dt><dd id="sale"></dd></div><div><dt>Qué cierra el paso</dt><dd id="cierra"></dd></div></dl></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mapa" id="mapa" aria-labelledby="t-mapa">
+  <div class="ancho dos">
+    <div>
+      <h2 id="t-mapa">No es un decorado. Es el mapa de Medellín.</h2>
+      <p>Las calles, las lomas y la altura de cada edificio salen de los datos abiertos de la Alcaldía de Medellín y de OpenStreetMap. En el centro, muchas fachadas vienen de fotos tomadas en la calle.</p>
+    </div>
+    <dl class="cifras">
+      <div><dt>8.195</dt><dd>edificios con su forma y su altura, solo en La Candelaria</dd></div>
+      <div><dt>1.280 m</dt><dd>mide por lado el mapa de cada barrio</dd></div>
+      <div><dt>8 cm</dt><dd>por punto tiene la foto aérea de la que sale el suelo</dd></div>
+    </dl>
+  </div>
+  <div class="ancho">
+    <figure class="corre" id="corre">
+      <img src="img/mapa_juego.webp" width="1920" height="1080" alt="La Candelaria vista desde el aire dentro del juego, con el viaducto del Metro cruzando el centro" loading="lazy">
+      <img class="datos" src="img/mapa_datos.webp" width="1920" height="1080" alt="La misma vista solo con los datos: curvas de nivel y el contorno de cada edificio" loading="lazy">
+      <span class="rotulo izq" aria-hidden="true">El mapa</span><span class="rotulo der" aria-hidden="true">El juego</span>
+      <input type="range" min="0" max="100" value="46" step="1" aria-label="Pasar del mapa al juego">
+    </figure>
+    <p class="menudo pie">La misma vista de La Candelaria. Arrastra la línea.</p>
+  </div>
+</section>
+
+<section class="juega" aria-labelledby="t-juega">
+  <div class="ancho">
+    <h2 id="t-juega">Corre, escóndete o pelea.</h2>
+    <p class="entrada">Un bate aguanta 22 golpes y las balas son pocas. El ruido los despierta. Correr cansa. Tú decides cuándo vale la pena.</p>
+    <video class="real" data-vivo controls muted loop playsinline preload="none" poster="img/juego.webp" src="video/juego.mp4" aria-label="Partida del juego en un celular"></video>
+  </div>
+  <div class="tira" tabindex="0" role="group" aria-label="Capturas del juego en celular" id="tira"></div>
+</section>
+
+<section class="infectados" id="infectados" aria-labelledby="t-inf">
+  <div class="ancho">
+    <h2 id="t-inf">Lo que quedó de los vecinos</h2>
+    <div class="seres">
+      <article><img src="img/caminante.webp" width="720" height="960" alt="Infectado con camisa rota y corbata roja, con hongos amarillos en el hombro" loading="lazy"><div><h3>Caminante</h3><p>Lento. El problema es que nunca viene solo.</p></div></article>
+      <article><img src="img/flaco.webp" width="720" height="960" alt="Criatura muy alta y delgada, de brazos largos y boca abierta" loading="lazy"><div><h3>Flaco</h3><p>El más rápido de todos. No le ganas en una recta larga.</p></div></article>
+      <article><img src="img/hinchado.webp" width="720" height="960" alt="Criatura enorme e hinchada, con un brazo gigante, bajo un viaducto" loading="lazy"><div><h3>Hinchado</h3><p>Aguanta el doble y pega el doble. Mejor rodearlo.</p></div></article>
+      <article><img src="img/cuatro.webp" width="720" height="960" alt="Criatura agachada en cuatro patas, lista para saltar" loading="lazy"><div><h3>Cuatro patas</h3><p>Corre pegado al piso. Cuando lo ves, ya está cerca.</p></div></article>
+    </div>
+    <div class="jefes">
+      <article><img src="img/mole.webp" width="1600" height="900" alt="La Mole, un monstruo de más de cuatro metros, camina hacia el jugador en la Plaza Botero" loading="lazy"><div><h3>La Mole</h3><p>Más de cuatro metros. Haz que se estrelle contra un muro y pégale en la espalda.</p></div></article>
+      <article><img src="img/madre.webp" width="1600" height="900" alt="La Madre, un monstruo altísimo y delgado, escupe veneno en una cancha de Santo Domingo" loading="lazy"><div><h3>La Madre</h3><p>Llama a los demás. Esquiva lo que escupe y espera a que se doble a tomar aire.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="retos" id="retos" aria-labelledby="t-retos">
+  <div class="ancho dos">
+    <div class="historia">
+      <h2 id="t-retos">Nueve capítulos para sacar a Abril</h2>
+      <p>«Soy Abril. Sigo viva, estoy en el Palacio Nacional.» Con ese mensaje en el radio empieza la historia: del centro al último Metro, y de ahí en cable hasta Santo Domingo.</p>
+      <p>También puedes encadenar los retos en una sola carrera con el modo Escapar, o jugar cada uno por aparte, en Fácil, Normal o Difícil.</p>
+    </div>
+    <dl class="modos">
+      <div><dt>Te persiguen</dt><dd>Cada vez salen más seguido. Aguanta 3, 5 o 10 minutos, o sin límite.</dd></div>
+      <div><dt>Punto seguro</dt><dd>Sigue la columna de luz sin despertar a los que duermen.</dd></div>
+      <div><dt>La horda</dt><dd>Tres oleadas y un tubo. Acaba con todos.</dd></div>
+      <div><dt>El jefe</dt><dd>Uno solo, muy grande, entre tú y la salida.</dd></div>
+      <div><dt>El último Metro</dt><dd>Sale a una hora fija. En Provenza lo que se va es la chiva.</dd></div>
+      <div><dt>La niebla sube</dt><dd>Trae el virus. Gánale loma arriba por las escaleras.</dd></div>
+      <div><dt>Rescate</dt><dd>Encuentra a alguien y llévalo vivo hasta un lugar seguro.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="preguntas" id="preguntas" aria-labelledby="t-preg">
+  <div class="ancho estrecho">
+    <h2 id="t-preg">Antes de bajarlo</h2>
+    <details open><summary>¿En qué celulares funciona?</summary><p>En Android 8.1 o más nuevo. Ocupa unos 260 MB. Mientras más memoria tenga el celular, mejor se ve: el juego ajusta los gráficos solo, y en la pausa los puedes cambiar.</p></details>
+    <details><summary>¿Necesita internet?</summary><p>No. La ciudad completa viene dentro del juego.</p></details>
+    <details><summary>¿Se puede jugar con control?</summary><p>Sí. Conecta un control al celular y el juego lo reconoce. Si los botones quedan cambiados, los ajustas desde la pausa.</p></details>
+    <details><summary>¿Para qué edad es?</summary><p>Tiene violencia contra monstruos y algo de sangre, que se puede quitar. No es para niños.</p></details>
+    <details><summary>¿Qué datos recoge?</summary><p>Ninguno. No pide permisos ni se conecta a internet. Los récords se guardan en tu celular. Lo explica la página de <a href="privacidad.html">privacidad</a>.</p></details>
+    <details><summary>¿Es un juego oficial de la ciudad?</summary><p>No. Es un proyecto independiente, sin relación con la Alcaldía, el Metro ni los negocios que aparecen. La historia es inventada.</p></details>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="t-final">
+  <picture><source media="(max-width:700px)" srcset="img/escape_alto.webp"><img class="fondo" src="img/escape.webp" alt="" loading="lazy"></picture>
+  <div class="ancho"><h2 id="t-final">El Metro no espera.</h2><div class="bajar" data-bajar></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="ancho">
+    <p><b>Medellín: No Way Out.</b> Hecho en Medellín por Ezequiel Ferro, también autor de <a href="https://geomaps.ejferrop.workers.dev/">GeoMaps</a>.</p>
+    <p>Ciudad: Distrito Especial de Ciencia, Tecnología e Innovación de Medellín, GeoMedellín, Subsecretaría de Catastro y Departamento Administrativo de Planeación, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, con cambios. Calles y lugares: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, ODbL. Fachadas del centro: fotos de gjbustamo (Mapillary), modificadas, CC BY-SA 4.0. Las capturas que muestran esos datos se comparten con la misma licencia. Las ilustraciones y los videos de los barrios se hicieron con ayuda de inteligencia artificial.</p>
+    <p><a href="privacidad.html">Privacidad</a></p>
+  </div>
+</footer>
+<script src="pagina.js" defer></script>
+</body>
+</html>
