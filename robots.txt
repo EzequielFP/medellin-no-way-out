@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://medellin-no-way-out.ejferrop.workers.dev/sitemap.xml

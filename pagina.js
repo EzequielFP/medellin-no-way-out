@@ -6,7 +6,8 @@ const PLAY = '';
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const flecha = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 2.6v18.8c0 .8.9 1.3 1.6.8l14.2-9.4c.6-.4.6-1.2 0-1.6L6.6 1.8C5.9 1.3 5 1.8 5 2.6z"/></svg>';
-for (const d of $$('[data-bajar]')) d.innerHTML = PLAY ? `<a class="boton" href="${PLAY}">${flecha}Descargar en Google Play</a>` : PRUEBA ? `<a class="boton" href="${PRUEBA}">${flecha}Pruébalo antes de que salga</a>` : `<span class="boton pronto">${flecha}Muy pronto en Google Play</span>`;
+for (const d of $$('[data-bajar]')) d.innerHTML = PLAY ? `<a class="boton" href="${PLAY}">${flecha}Descargar en Google Play</a>` : PRUEBA ? `<a class="boton" href="#prueba">${flecha}Pruébalo antes de que salga</a>` : `<span class="boton pronto">${flecha}Muy pronto en Google Play</span>`;
+if (PRUEBA && !PLAY) { $('#prueba').hidden = false; $('#entrar').innerHTML = `<a class="boton" href="${PRUEBA}">${flecha}Entrar a la prueba</a>`; } // los tres pasos para los invitados: solo salen mientras dura la prueba
 
 const barra = $('.barra'), mide = () => barra.classList.toggle('puesta', scrollY > innerHeight * .55); addEventListener('scroll', mide, { passive: true }); mide();
 
