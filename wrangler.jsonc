@@ -1,0 +1,7 @@
+{
+  // Cloudflare publica esta carpeta tal cual, sin compilar nada
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "medellin-no-way-out",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./" }
+}
