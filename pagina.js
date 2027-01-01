@@ -1,7 +1,7 @@
 // ---------- Lo unico que hay que cambiar cuando el juego este en Google Play ----------
 // PRUEBA: el enlace de la prueba cerrada que da Play Console («Participar en la Web»). PLAY: el de la ficha publica.
 // Mientras los dos esten vacios, el boton dice «Muy pronto en Google Play».
-const PRUEBA = '';
+const PRUEBA = 'https://play.google.com/apps/testing/co.nowayout.medellin';
 const PLAY = '';
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
