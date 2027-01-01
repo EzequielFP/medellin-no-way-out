@@ -25,6 +25,7 @@ h1{line-height:.84}h1 .placa{font-size:clamp(28px,4.6vw,66px);margin-bottom:.16e
 .lema{font-size:clamp(20px,2.1vw,30px);line-height:1.3;max-width:26em;margin:.7em 0 1.1em;text-wrap:balance}
 .boton{display:inline-flex;align-items:center;gap:.55em;min-height:60px;padding:.42em 1.05em .36em;border-radius:5px;background:var(--aviso);color:var(--sobre);font-weight:700;font-size:clamp(23px,2vw,29px);line-height:1.05;text-decoration:none}
 a.boton:hover{background:#ffd658}.boton svg{width:.86em;height:.86em;flex:none}.boton.pronto{background:#0c1315cc;color:var(--aviso);box-shadow:inset 0 0 0 2px var(--aviso)}
+.boton.segundo{background:none;color:var(--aviso);box-shadow:inset 0 0 0 2px var(--aviso)}a.boton.segundo:hover{background:#ffffff14}
 .bajar{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.bajar+.menudo{margin-top:1em;color:var(--niebla)}
 
 section{position:relative}.salidas,.mapa,.juega,.infectados,.retos,.preguntas,.prueba{padding:var(--aire) 0}
@@ -42,7 +43,7 @@ section{position:relative}.salidas,.mapa,.juega,.infectados,.retos,.preguntas,.p
 .ficha{padding:clamp(16px,2.4vw,34px)}.ficha>p{max-width:38em;font-size:clamp(18px,1.5vw,23px);line-height:1.4}.ficha dl{display:flex;flex-wrap:wrap;gap:12px 44px;margin-top:16px}.ficha dt{font-size:18px;color:var(--gris)}.ficha dd{font:700 clamp(23px,2vw,30px)/1.1 var(--letrero);font-stretch:75%;color:var(--aviso)}
 
 .prueba{background:var(--tabla)}
-.paradas{list-style:none;margin:0 0 clamp(28px,4vw,52px);padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
+.paradas{list-style:none;margin:0 0 clamp(28px,4vw,52px);padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
 .paradas li{position:relative;padding:44px clamp(18px,3vw,48px) 0 0}.paradas li::before{content:'';position:absolute;top:10px;left:12px;right:-12px;height:5px;background:var(--aviso)}.paradas li:last-child::before{right:auto;width:0}
 .paradas li::after{content:'';position:absolute;top:0;left:0;width:25px;height:25px;border-radius:50%;border:5px solid var(--aviso);background:var(--tabla)}
 .paradas p{margin-top:.5em;color:var(--gris);line-height:1.45;max-width:24em}

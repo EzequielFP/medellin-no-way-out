@@ -8,7 +8,10 @@ Juego de acción y supervivencia para Android, en siete barrios de Medellín hec
 
 ### [Abrir la página del juego](https://medellin-no-way-out.ejferrop.workers.dev/)
 
-El juego está en prueba cerrada en Google Play: por ahora solo lo pueden instalar las personas invitadas.
+El juego está en prueba en Google Play y cualquiera puede entrar, con la misma cuenta de Google en los dos pasos:
+
+1. [Unirse al grupo de probadores](https://groups.google.com/g/medellin-no-way-out).
+2. [Aceptar la prueba](https://play.google.com/apps/testing/co.nowayout.medellin) e instalarlo.
 
 ## Qué hay en este repositorio
 
@@ -16,7 +19,7 @@ Solo la página web. El código del juego no está aquí. No usa librerías ni h
 
 - `index.html`, `estilo.css`, `pagina.js`: la página.
 - `privacidad.html`: la política de privacidad del juego.
-- `pagina.js` empieza con `PRUEBA` y `PLAY`: los enlaces del botón de descarga.
+- `pagina.js` empieza con `PRUEBA`, `GRUPO` y `PLAY`: los enlaces de los botones.
 - `wrangler.jsonc` y `.assetsignore`: le dicen a Cloudflare qué publicar.
 
 Cada cambio que llega a `main` lo publica Cloudflare solo.
